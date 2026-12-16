@@ -8,6 +8,20 @@ PC版「Dishonored」の字幕・メニュー・アイテム名・メモなど�
 - ナイフ・オブ・ダンウォール（The Knife of Dunwall）
 - ブリグモア・ウィッチーズ（The Brigmore Witches）
 
+## ゲームのデータは含まれていません / No game data included
+
+**本パッチに、ゲームのデータ（プログラム・画像・音声など）は一切入っていません。お手元のゲームの文字データを日本語に書き換え、日本語フォントを追加するパッチです。**
+
+- 入っているのは、独自の日本語訳、日本語フォント、書き換えを行うプログラムと、書き換える場所を示す項目名などの情報だけです。
+- 使用するには、正規に購入したゲーム本体が必要です。
+- 海賊版の使用を認めたり、助けたりするものではありません。
+
+**This patch does NOT contain any game data (no game programs, images, audio, etc.). It rewrites the text data of the game already installed on your own PC into Japanese and adds a Japanese font.**
+
+- It includes only an original Japanese translation, Japanese font data, the patching scripts, and identifiers (such as entry names) used to locate the text to be replaced.
+- A legitimately purchased copy of the game is required.
+- This patch does not condone or support piracy in any way.
+
 ## スクリーンショット
 
 | タイトル画面 | 会話とUI |
